@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script src="script.js" defer></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet" />
+    <title>Pringles</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li>Início</li>
+          <li>Promoções</li>
+          <li>Produtos</li>
+          <li>Contato</li>
+        </ul>
+      </nav>
+      <img class="logo" src="assets/logo.png" alt="logotipo Pringles" />
+      <div>
+        <img src="assets/lupa.svg" alt="" />
+        <img src="assets/usuario.svg" alt="" />
+      </div>
+      <img class="menuHamburguer" src="assets/menu.svg" alt="" />
+    </header>
+    <div class="slides">
+      <!-- AZUL -->
+      <div class="slide active">
+        <img class="imgCirc" src="assets/circ1.webp" alt="" />
+        <div class="conteudo">
+          <div class="tituloSlide">
+            <h2>Salt e Vinegar</h2>
+          </div>
+          <p>
+            It is a long established fact that a reader will be distracted by the readable content of a page when
+            looking at its layout. The point of using Lorem Ipsum is that
+          </p>
+          <button class="botaoPrimario">VER NA LOJA</button>
+        </div>
+        <div class="produtos">
+          <img src="assets/azul.webp" alt="" />
+          <img class="imgNext" src="assets/rosa.webp" alt="" />
+        </div>
+        <img class="pringlesFundo" src="assets/pringlesFundo.svg" alt="" />
+      </div>
+
+      <!-- ROSA -->
+      <div class="slide">
+        <img class="imgCirc" src="assets/circ2.webp" alt="" />
+        <div class="conteudo">
+          <div class="tituloSlide">
+            <h2>Ham & Cheese</h2>
+          </div>
+          <p>
+            It is a long established fact that a reader will be distracted by the readable content of a page when
+            looking at its layout. The point of using Lorem Ipsum is that
+          </p>
+          <button class="botaoPrimario">VER NA LOJA</button>
+        </div>
+        <div class="produtos">
+          <img src="assets/rosa.webp" alt="" />
+          <img class="imgNext" src="assets/laranja.webp" alt="" />
+        </div>
+        <img class="pringlesFundo" src="assets/pringlesFundo.svg" alt="" />
+      </div>
+
+      <!-- LARANJA -->
+      <div class="slide">
+        <img class="imgCirc" src="assets/circ3.webp" alt="" />
+        <div class="conteudo">
+          <div class="tituloSlide">
+            <h2>Paprika</h2>
+          </div>
+
+          <p>
+            It is a long established fact that a reader will be distracted by the readable content of a page when
+            looking at its layout. The point of using Lorem Ipsum is that
+          </p>
+          <button class="botaoPrimario">VER NA LOJA</button>
+        </div>
+        <div class="produtos">
+          <img src="assets/laranja.webp" alt="" />
+          <img class="imgNext" src="assets/verde.webp" alt="" />
+        </div>
+        <img class="pringlesFundo" src="assets/pringlesFundo.svg" alt="" />
+      </div>
+
+      <!-- VERDE -->
+      <div class="slide">
+        <img class="imgCirc" src="assets/circ4.webp" alt="" />
+        <div class="conteudo">
+          <div class="tituloSlide">
+            <h2>Cheese & Onion</h2>
+          </div>
+          <p>
+            It is a long established fact that a reader will be distracted by the readable content of a page when
+            looking at its layout. The point of using Lorem Ipsum is that
+          </p>
+          <button class="botaoPrimario">VER NA LOJA</button>
+        </div>
+        <div class="produtos">
+          <img src="assets/verde.webp" alt="" />
+          <img class="imgNext" src="assets/azul.webp" alt="" />
+        </div>
+        <img class="pringlesFundo" src="assets/pringlesFundo.svg" alt="" />
+      </div>
+
+      <div class="navSlides">
+        <ul class="bullets">
+          <li class="active"></li>
+          <li></li>
+          <li></li>
+          <li></li>
+        </ul>
+        <div class="botoesNav">
+          <button class="botaoPrev">
+            <img src="assets/setaPrev.svg" alt="" />
+          </button>
+          <button class="botaoNext">
+            <img src="assets/setaNext.svg" alt="" />
+          </button>
+        </div>
+      </div>
+    </div>
+    <section class="secao2">
+      <div class="linhaVetorial">
+        <!-- Folha de um papel -->
+        <svg width="1822" height="1966" viewBox="0 0 1822 1966" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Desenho -->
+          <path
+            d="M2.81006 121.88C410.43 162.27 811.3 47.43 1216.76 29.97C1326.25 25.26 1441.55 29.04 1536.48 83.8C1671.26 161.55 1732.76 322.16 1767.46 473.85C1784.65 549 1797.79 626.12 1791.39 702.95C1784.99 779.78 1757.37 857.01 1702.69 911.35C1602.94 1010.46 1447.41 1011.43 1316.83 998.26C1187.31 985.2 1058.55 954.78 935.01 914.07C809.51 872.72 686.91 820.33 556.43 796.06C487.09 783.16 413.45 778.81 347.83 804.66C235.64 848.85 171.95 974.21 166.65 1094.67C157.62 1299.92 298.29 1507.2 500.63 1558.23C603.15 1584.08 712.77 1564.79 810.71 1524.96C908.65 1485.14 997.16 1425.77 1085.9 1368.28C1231.61 1273.88 1484.6 1104.7 1642.32 1267.79C1693.89 1321.11 1718.09 1396.78 1719.69 1470.94C1720.54 1510.49 1714.96 1551.53 1694.05 1585.11C1667.49 1627.77 1619.55 1652.92 1570.97 1665.82C1484.86 1688.7 1393.67 1678.91 1305.24 1689.86C1151.95 1708.83 1060.48 1804.39 1080.83 1961.81"
+            stroke="white"
+            stroke-width="57" />
+        </svg>
+      </div>
+
+      <div class="marquee">
+        <div class="marquee-inner">
+          <!-- FAIXA FUNDO -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 1440 400"
+            width="100%"
+            style="overflow: visible"
+            class="marquee-bg-svg">
+            <path
+              stroke="currentColor"
+              stroke-width="120"
+              stroke-linecap="round"
+              d="M-71 400 Q 100 50 720 190 Q 1000 250 1511 200"
+              fill="none" />
+          </svg>
+
+          <!-- TEXTO -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 1400 400"
+            width="100%"
+            style="overflow: visible"
+            class="marquee-text-svg">
+            <defs>
+              <path d="M-71 400 Q 100 50 720 190 Q 1000 250 1511 200" id="curve" />
+            </defs>
+            <text width="100%" style="transform: translate3d(0, 0, 0)">
+              <textPath
+                style="transform: translate3d(0, 0, 0)"
+                alignment-baseline="middle"
+                href="#curve"
+                startOffset="20%">
+                Gustavo Campelo · DevArt · Projetos de Alto Valor ·
+              </textPath>
+            </text>
+          </svg>
+
+          <div class="marquee-overlay"></div>
+        </div>
+      </div>
+
+      <div class="etapa laranja">
+        <div class="card">
+          <img class="iconeCard" src="assets/icone-card1.svg" alt="" />
+          <img class="seta" src="assets/arrow1.svg" alt="" />
+          <h2>Sabor</h2>
+          <p>Uma lata nova a estrear, o sabor de sempre que te faz salivar por mais.</p>
+        </div>
+        <img class="lataEtapa" src="assets/laranja.webp" alt="" />
+      </div>
+
+      <div class="etapa azul">
+        <img class="lataEtapa" src="assets/azul.webp" alt="" />
+        <div class="card">
+          <img class="iconeCard" src="assets/icone-card2.svg" alt="" />
+          <img class="seta" src="assets/arrow2.svg" alt="" />
+          <h2>Explosão</h2>
+          <p>Da explosão de sabor das Salt & Vinegar</p>
+        </div>
+      </div>
+
+      <div class="etapa verde">
+        <div class="card">
+          <img class="iconeCard" src="assets/icone-card3.svg" alt="" />
+          <img class="seta" src="assets/arrow3.svg" alt="" />
+          <h2>Sinfonia</h2>
+          <p>ao tilintar das tuas papilas gustativas com as Sour Cream & Onion.</p>
+        </div>
+        <img class="lataEtapa" src="assets/verde.webp" alt="" />
+      </div>
+    </section>
+    <section class="secao3">
+      <div class="conteudoSec3">
+        <h2>Descubra o teu sabor favorito para momentos perfeitos Pringles</h2>
+        <div class="botaoSecao3">
+          <img src="assets/arrow4.svg" alt="" />
+          <button class="botaoPrimario">ACESSAR LOJA</button>
+        </div>
+      </div>
+
+      <footer>
+        <div class="divLataPringlesOriginal">
+          <img src="assets/pringles-original.webp" alt="" class="lataPringlesOriginal" />
+        </div>
+
+        <div class="devArt">
+          <div class="logotipo">
+            <img src="assets/devArt-logo.svg" alt="" />
+            <div>
+              <h3>Dev Art</h3>
+              <p>Projetos de Alto Valor</p>
+            </div>
+          </div>
+          <p class="creditos">© Gustavo Campelo - Todos os Direitos Reservados</p>
+        </div>
+        <div class="divGustavoPringles">
+          <img src="assets/gustavoPringles.webp" alt="" class="gustavoPringles" />
+        </div>
+      </footer>
+    </section>
+
+    <!-- BIBLIOTECAS -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+  </body>
+</html>
