@@ -1,7 +1,7 @@
-<h1 align="center"> DevArt 🎨</h1>
+<h1 align="center"> DevArt - Pringles 🎨</h1>
 
 <p align="center">
-Redesign do site da Pringles com foco em visual moderno e responsivo.
+Redesign da landing page da Pringles com visual moderno, responsivo e animado com GSAP
 </p>
 
 <p align="center">
@@ -10,24 +10,25 @@ Redesign do site da Pringles com foco em visual moderno e responsivo.
 </p>
 
 <p align="center">
-  <img alt="Capa DevLinks" src="assets/preview.png" style="border-radius: 10px;">
+  <img alt="Capa DevArt - Pringles" src="assets/readme-preview.png" style="border-radius: 10px;">
 <br>
 
 ## 🚀 Tecnologias
 
 Esse projeto foi desenvolvido com as seguintes tecnologias:
 
-- Figma
 - HTML e CSS
 - JavaScript
-- GSAP
+- GSAP (ScrollTrigger)
+- SplitType
+- Figma
 - Git e Github
 
 ## 💻 Projeto
 
-- Este projeto apresenta uma landing page totalmente repaginada do site da Pringles, trazendo um design moderno, dinâmico e 100% responsivo. A proposta foi explorar uma identidade visual mais ousada e envolvente, garantindo ótima experiência em qualquer dispositivo.
+- O DevArt - Pringles é um redesign da landing page da Pringles feito a partir de um layout no Figma do desafio DevArt, com uma identidade visual mais ousada, apresentação dos sabores e layout 100% responsivo.
 
-- Foi utilizado a biblioteca GSAP para animar o site!
+- As animações foram feitas com GSAP: ScrollTrigger para as cenas ligadas à rolagem, timelines para as latas de cada sabor e SplitType para animar os títulos letra por letra no slider de sabores, tudo com HTML semântico, CSS próprio e JavaScript puro.
 
 <h2 align="center">📌 Desenvolvedores</h2>
 
@@ -48,4 +49,4 @@ Esse projeto foi desenvolvido com as seguintes tecnologias:
 
 ---
 
-<p align="center">Feito com ♥ por Guilherme 💜</p>
+<p align="center">Feito com ♥ por rebellatoGui</p>
